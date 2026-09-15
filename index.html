@@ -69,6 +69,7 @@
             border-radius: 4px;
         }
     </style>
+    
     <!-- Animation & Interaction Styles -->
     <style data-purpose="interactive-styles">
         @keyframes floatPulse {
@@ -89,6 +90,13 @@
 
         .backdrop-hero {
             background: radial-gradient(circle at 70% 30%, rgba(20, 20, 20, 0.4) 0%, rgba(18, 18, 18, 0.88) 65%, #121212 100%);
+        }
+    </style>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5rem;
         }
     </style>
 </head>
@@ -117,11 +125,11 @@
             </a>
 
             <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
-                <a class="hover:text-brand-gold transition-colors" href="#top">Início</a>
-                <a class="hover:text-brand-gold transition-colors" href="#como-funciona">Como Funciona</a>
-                <a class="hover:text-brand-gold transition-colors" href="#kits">Kits</a>
-                <a class="hover:text-brand-gold transition-colors" href="#vantagens">Vantagens</a>
-                <a class="hover:text-brand-gold transition-colors" href="#duvidas">Dúvidas</a>
+                <a class="block text-zinc-200 hover:text-brand-gold p-y text-base front-medium transition-colors" href="#top">Início</a>
+                <a class="block text-zinc-200 hover:text-brand-gold p-y text-base front-medium transition-colors" href="#como-funciona">Como Funciona</a>
+                <a class="block text-zinc-200 hover:text-brand-gold p-y text-base front-medium transition-colors" href="#kits">Kits</a>
+                <a class="block text-zinc-200 hover:text-brand-gold p-y text-base front-medium transition-colors" href="#vantagens">Vantagens</a>
+                <a class="block text-zinc-200 hover:text-brand-gold p-y text-base front-medium transition-colors" href="#duvidas">Dúvidas</a>
             </nav>
 
             <div class="hidden md:flex items-center">
@@ -150,10 +158,10 @@
 
         <div class="hidden md:hidden bg-brand-charcoal border-b border-white/10 px-6 py-5 space-y-4" id="mobileNav">
             <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#top">Início</a>
-            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#kits">Kits de
-                Festa</a>
             <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#como-funciona">Como
                 Funciona</a>
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#kits">Kits de
+                Festa</a>
             <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium"
                 href="#vantagens">Vantagens</a>
             <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#duvidas">Dúvidas
@@ -467,13 +475,13 @@
 
                 <div class="flex flex-wrap gap-2 mb-10" id="filterContainer">
                     <button
-                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white hover:bg-stone-200 transition-all"
                         onclick="filterKits('all')">Todos</button>
                     <button
-                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        class="filter-btn px-4 py-2 text-xs font-semibold rounded-full bg-stone-100 text-zinc-700 hover:bg-stone-200 transition-all"
                         onclick="filterKits('infantil')">Infantil</button>  
                     <button
-                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        class="filter-btn px-4 py-2 text-xs font-semibold rounded-full bg-stone-100 text-zinc-700 hover:bg-stone-200 transition-all"
                         onclick="filterKits('adulto')">Adulto</button>
                     <button
                         class="filter-btn px-4 py-2 text-xs font-semibold rounded-full bg-stone-100 text-zinc-700 hover:bg-stone-200 transition-all"
@@ -689,8 +697,8 @@
                         </button>
                         <div class="hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed border-t border-stone-100 pt-3"
                             id="faqContent-3">
-                            A retirada é realizada normalmente um dia antes da festa ou na manhã do evento, no bairro
-                            Golandim em São Gonçalo do Amarante. A devolução acontece no dia seguinte, no horário
+                            A retirada é realizada normalmente um dia antes da festa ou na manhã do evento, no bairro:
+                            Golandim - São Gonçalo do Amarante, n°: 95. A devolução acontece no dia seguinte, no horário
                             acordado pelo WhatsApp no ato do contrato.
                         </div>
                     </div>
@@ -745,7 +753,11 @@
                                 d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
                                 fill-rule="evenodd"></path>
                         </svg>
-                        <span>Golandim – São Gonçalo do Amarante / RN</span>
+                        <span>
+                            <a href="https://maps.app.goo.gl/ziokB9Xb2fQUTe358" class="hover:text-brand-gold transition-colors" target="_blank" rel="noopener noreferrer">
+                                Golandim - São Gonçalo do Amarante / RN
+                            </a>
+                        </span>
                     </div>
                 </div>
 
@@ -766,7 +778,7 @@
                     <h4 class="text-white text-sm font-semibold tracking-wider uppercase">Atendimento &amp; Social</h4>
                     <div class="space-y-2 text-sm">
                         <a class="flex items-center gap-2.5 text-zinc-400 hover:text-brand-peach transition-colors"
-                            href="https://instagram.com" rel="noopener noreferrer" target="_blank">
+                            href="https://www.instagram.com/josi3.decoracoes/" rel="noopener noreferrer" target="_blank">
                             <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
                                 <path
                                     d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
@@ -1052,109 +1064,9 @@
                 grid.appendChild(card);
             });
         }
-
-        function filterKits(category) {
-            document.querySelectorAll(".filter-btn").forEach(btn => {
-                btn.classList.remove("bg-brand-dark", "text-white");
-                btn.classList.add("bg-stone-100", "text-zinc-700");
-            });
-
-            const activeBtn = event.currentTarget;
-            if (activeBtn) {
-                activeBtn.classList.add("bg-brand-dark", "text-white");
-                activeBtn.classList.remove("bg-stone-100", "text-zinc-700");
-            }
-
-            renderKits(category);
-        }
-
-        function openKitModal(kitId) {
-            const kit = KITS_DATA.find(k => k.id === kitId);
-            if (!kit) return;
-
-            document.getElementById("modalTitle").innerText = kit.title;
-            document.getElementById("modalPrice").innerText = kit.price;
-            document.getElementById("modalBadge").innerText = kit.badge;
-            document.getElementById("modalImage").src = kit.image;
-
-            const itemsList = document.getElementById("modalItems");
-            itemsList.innerHTML = "";
-            kit.items.forEach(item => {
-                const li = document.createElement("li");
-                li.className = "flex items-start gap-2";
-                li.innerHTML = `
-          <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-          <span>${item}</span>
-        `;
-                itemsList.appendChild(li);
-            });
-
-            const btnWhatsApp = document.getElementById("modalWhatsAppBtn");
-            btnWhatsApp.onclick = () => {
-                openWhatsApp(`Olá Josi! Gostaria de consultar a disponibilidade do ${kit.title} (${kit.price}) para uma data específica.`);
-            };
-
-            const modal = document.getElementById("kitModal");
-            modal.classList.remove("hidden");
-            document.body.classList.add("overflow-hidden");
-        }
-
-        function closeModal() {
-            const modal = document.getElementById("kitModal");
-            modal.classList.add("hidden");
-            document.body.classList.remove("overflow-hidden");
-        }
-
-        function toggleFaq(index) {
-            const content = document.getElementById(`faqContent-${index}`);
-            const icon = document.getElementById(`faqIcon-${index}`);
-
-            if (content.classList.contains("hidden")) {
-                content.classList.remove("hidden");
-                icon.classList.add("rotate-180");
-            } else {
-                content.classList.add("hidden");
-                icon.classList.remove("rotate-180");
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            renderKits("all");
-
-            const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-            const mobileNav = document.getElementById("mobileNav");
-
-            if (mobileMenuBtn && mobileNav) {
-                mobileMenuBtn.addEventListener("click", () => {
-                    mobileNav.classList.toggle("hidden");
-                });
-
-                // Close menu on link click
-                mobileNav.querySelectorAll("a").forEach(link => {
-                    link.addEventListener("click", () => {
-                        mobileNav.classList.add("hidden");
-                    });
-                });
-            }
-
-            // Close modal on Escape press
-            window.addEventListener("keydown", (e) => {
-                if (e.key === "Escape") {
-                    closeModal();
-                }
-            });
-
-            // Close modal when clicking on overlay background
-            const modal = document.getElementById("kitModal");
-            if (modal) {
-                modal.addEventListener("click", (e) => {
-                    if (e.target === modal) {
-                        closeModal();
-                    }
-                });
-            }
-        });
     </script>
+
+    <script src="/assets/js/main.js" data-purpose="main-script"></script>
 </body>
 
 </html>
