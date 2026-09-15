@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Josi Decorações | Pegue e Monte sua Festa</title>
+    <meta
+        content="Decorações completas de pegue e monte em Golandim, São Gonçalo do Amarante - RN. Alugue kits de festa infantis, temáticos e adultos com facilidade e economia."
+        name="description" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Dancing+Script:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+
+    <script data-purpose="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#121212',
+                            charcoal: '#1A1A1A',
+                            cardDark: '#232323',
+                            gold: '#C5A059',
+                            goldHover: '#B28E46',
+                            nude: '#FAF8F5',
+                            nudeSoft: '#F5EFEB',
+                            peach: '#E89C83',
+                            whatsapp: '#25D366',
+                            whatsappDark: '#1EBE5D'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        script: ['"Caveat"', '"Dancing Script"', 'cursive']
+                    },
+                    boxShadow: {
+                        'glow': '0 0 25px rgba(37, 211, 102, 0.35)',
+                        'card': '0 10px 30px -5px rgba(0, 0, 0, 0.05)',
+                        'card-hover': '0 20px 40px -10px rgba(0, 0, 0, 0.12)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style data-purpose="custom-typography">
+        .font-script {
+            font-family: 'Caveat', 'Dancing Script', cursive;
+        }
+
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #F1EAE2;
+        }
+
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+    </style>
+    <!-- Animation & Interaction Styles -->
+    <style data-purpose="interactive-styles">
+        @keyframes floatPulse {
+
+            0%,
+            100% {
+                transform: translateY(0px) scale(1);
+            }
+
+            50% {
+                transform: translateY(-4px) scale(1.03);
+            }
+        }
+
+        .animate-float-pulse {
+            animation: floatPulse 3s ease-in-out infinite;
+        }
+
+        .backdrop-hero {
+            background: radial-gradient(circle at 70% 30%, rgba(20, 20, 20, 0.4) 0%, rgba(18, 18, 18, 0.88) 65%, #121212 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-brand-nude text-zinc-800 font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+    <header
+        class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <a aria-label="Josi Decorações - Página Inicial" class="flex items-center gap-2 group focus:outline-none" href="#top">
+                <div class="flex flex-col">
+                    <div class="flex items-center gap-1.5">
+                        <span class="font-serif italic text-2xl sm:text-3xl text-white tracking-wide">Josi</span>
+
+                        <svg class="w-5 h-5 text-brand-peach transition-transform group-hover:scale-110"
+                            fill="currentColor" viewbox="0 0 24 24">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                            </path>
+                        </svg>
+                    </div>
+                    <span
+                        class="text-[10px] tracking-[0.25em] uppercase text-zinc-300 font-medium -mt-1 pl-0.5">Decorações</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+                <a class="hover:text-brand-gold transition-colors" href="#top">Início</a>
+                <a class="hover:text-brand-gold transition-colors" href="#como-funciona">Como Funciona</a>
+                <a class="hover:text-brand-gold transition-colors" href="#kits">Kits</a>
+                <a class="hover:text-brand-gold transition-colors" href="#vantagens">Vantagens</a>
+                <a class="hover:text-brand-gold transition-colors" href="#duvidas">Dúvidas</a>
+            </nav>
+
+            <div class="hidden md:flex items-center">
+                <button
+                    class="inline-flex items-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 shadow-glow hover:shadow-lg focus:ring-2 focus:ring-brand-whatsapp focus:ring-offset-2 focus:ring-offset-brand-dark"
+                    data-purpose="header-cta-button"
+                    onclick="openWhatsApp('Olá! Gostaria de consultar os kits disponíveis na Josi Decorações.')">
+
+                    <svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                        </path>
+                    </svg>
+                    <span>Fale Conosco</span>
+                </button>
+            </div>
+
+            <button aria-label="Abrir menu de navegação"
+                class="md:hidden text-zinc-300 hover:text-white p-2 focus:outline-none" id="mobileMenuBtn">
+                <svg class="w-6 h-6" fill="none" id="menuIcon" stroke="currentColor" viewbox="0 0 24 24">
+                    <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="hidden md:hidden bg-brand-charcoal border-b border-white/10 px-6 py-5 space-y-4" id="mobileNav">
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#top">Início</a>
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#kits">Kits de
+                Festa</a>
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#como-funciona">Como
+                Funciona</a>
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium"
+                href="#vantagens">Vantagens</a>
+            <a class="block text-zinc-200 hover:text-brand-gold py-1 text-base font-medium" href="#duvidas">Dúvidas
+                Frequentes</a>
+            <button
+                class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-brand-whatsapp text-white py-3 rounded-xl font-semibold"
+                onclick="openWhatsApp('Olá! Quero conhecer os kits da Josi Decorações!')">
+                Fale Conosco no WhatsApp
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="relative bg-brand-dark text-white overflow-hidden" data-purpose="hero-section" id="top" href="#top">
+           
+            <div class="absolute inset-0 z-0">
+                <img alt="Ceo Josi Decorações"
+                    class="w-full h-full object-cover object-center opacity-40 md:opacity-100"
+                    src="/assets/image/josideco_herosection.jpg" />
+                <div class="absolute inset-0 backdrop-hero"></div>
+            </div>
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 md:pt-24 md:pb-32 grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                 
+                    <div>
+                        <div class="inline-flex items-center gap-2 mb-4">
+                            <span class="font-serif italic text-3xl md:text-4xl text-white">Josi</span>
+                            <svg class="w-6 h-6 text-brand-peach" fill="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                                </path>
+                            </svg>
+                            <span
+                                class="text-xs uppercase tracking-[0.25em] text-zinc-400 font-semibold self-end pb-1">Decorações</span>
+                        </div>
+                        <h1
+                            class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                            Pegue e monte <br />
+                            <span class="text-white">sua festa!</span>
+                        </h1>
+                    </div>
+                   
+                    <div class="flex items-center gap-2 text-brand-gold text-sm sm:text-base font-medium">
+                        <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+                            <path clip-rule="evenodd"
+                                d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                fill-rule="evenodd"></path>
+                        </svg>
+                        <span>Golandim – São Gonçalo do Amarante / RN</span>
+                    </div>
+                    
+                    <p class="text-zinc-300 text-base sm:text-lg max-w-xl leading-relaxed">
+                        Decorações completas para todos os tipos de eventos. Você escolhe o tema, aluga, retira, monta
+                        do seu jeito e depois é só entregar. <strong class="text-white font-semibold">Simples
+                            assim!</strong>
+                    </p>
+                    
+                    <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <button
+                            class="inline-flex items-center justify-center gap-3 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white px-7 py-4 rounded-full font-bold text-base transition-all duration-300 shadow-glow transform hover:-translate-y-0.5"
+                            onclick="openWhatsApp('Olá Josi! Quero ver o catálogo de kits de pegue e monte.')">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                                </path>
+                            </svg>
+                            <span>Ver nossos kits no WhatsApp</span>
+                            <svg class="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <a class="inline-flex items-center justify-center px-6 py-4 rounded-full border border-white/25 hover:border-brand-gold text-zinc-200 hover:text-brand-gold text-base font-semibold transition-all"
+                            href="#kits">
+                            Explorar Catálogo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-5 flex justify-end">
+                    <div class="relative text-right">
+                        <p
+                            class="font-script text-3xl sm:text-4xl md:text-5xl text-brand-nudeSoft leading-tight drop-shadow-md">
+                            Transforme <br />momentos em <br />lembranças <br />especiais!
+                        </p>
+                        <div class="mt-3 flex justify-end">
+                            <svg class="w-10 h-10 text-brand-peach" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+      
+        <section class="bg-[#F8F4EE] border-y border-stone-200/80 py-10" data-purpose="benefits-bar">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Benefit 1 -->
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center flex-shrink-0">
+                            <!-- Diamond / Quality Icon -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-zinc-900 text-base">Decorações completas</h3>
+                            <p class="text-sm text-zinc-600 mt-0.5">Tudo o que você precisa em um só lugar.</p>
+                        </div>
+                    </div>
+                 
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brand-peach/15 text-brand-peach flex items-center justify-center flex-shrink-0">
+                          
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-zinc-900 text-base">Economia real</h3>
+                            <p class="text-sm text-zinc-600 mt-0.5">Beleza e qualidade por um preço justo.</p>
+                        </div>
+                    </div>
+                  
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center flex-shrink-0">
+                  
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-zinc-900 text-base">Diversos temas</h3>
+                            <p class="text-sm text-zinc-600 mt-0.5">Do infantil ao adulto, tem para todos os gostos.</p>
+                        </div>
+                    </div>
+         
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brand-peach/15 text-brand-peach flex items-center justify-center flex-shrink-0">
+                       
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round"
+                                    stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-zinc-900 text-base">Você monta do seu jeito</h3>
+                            <p class="text-sm text-zinc-600 mt-0.5">Liberdade total para criar a festa perfeita.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+  
+        <section class="py-20 bg-brand-nude" data-purpose="how-it-works" id="como-funciona">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+                    <div class="lg:col-span-4 space-y-2">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 leading-tight">
+                            Como <br />funciona?
+                        </h2>
+                        <p class="font-script text-3xl sm:text-4xl text-brand-gold font-bold">
+                            É fácil e prático!
+                        </p>
+                        <div class="w-12 h-1 bg-brand-peach/60 rounded-full mt-2"></div>
+                    </div>
+   
+                    <div class="lg:col-span-8">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 relative">
+    
+                            <div
+                                class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm flex flex-col justify-between hover:border-brand-gold transition-colors">
+                                <div>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span
+                                            class="w-8 h-8 rounded-full bg-brand-gold text-white font-bold text-xs flex items-center justify-center">01</span>
+                                        <span class="text-brand-gold">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                                viewbox="0 0 24 24">
+                                                <path
+                                                    d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+                                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <h4 class="font-bold text-zinc-900 text-base mb-1">Escolha o kit</h4>
+                                    <p class="text-xs text-zinc-600 leading-relaxed">Veja nossos temas e confira os
+                                        detalhes de cada decoração.</p>
+                                </div>
+                            </div>
+        
+                            <div
+                                class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm flex flex-col justify-between hover:border-brand-gold transition-colors">
+                                <div>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span
+                                            class="w-8 h-8 rounded-full bg-brand-gold text-white font-bold text-xs flex items-center justify-center">02</span>
+                                        <span class="text-brand-gold">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                                viewbox="0 0 24 24">
+                                                <path
+                                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <h4 class="font-bold text-zinc-900 text-base mb-1">Reserve a data</h4>
+                                    <p class="text-xs text-zinc-600 leading-relaxed">Consulte a disponibilidade com
+                                        antecedência e garanta o seu kit.</p>
+                                </div>
+                            </div>
+   
+                            <div
+                                class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm flex flex-col justify-between hover:border-brand-gold transition-colors">
+                                <div>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span
+                                            class="w-8 h-8 rounded-full bg-brand-gold text-white font-bold text-xs flex items-center justify-center">03</span>
+                                        <span class="text-brand-gold">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                                viewbox="0 0 24 24">
+                                                <path
+                                                    d="M8 17a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4zM3 4h3l2.4 11.2a1 1 0 001 .8h8.8a1 1 0 001-.8L21 6H7"
+                                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <h4 class="font-bold text-zinc-900 text-base mb-1">Retire e monte</h4>
+                                    <p class="text-xs text-zinc-600 leading-relaxed">Você mesmo busca em Golandim, monta
+                                        com facilidade e aproveita a festa!</p>
+                                </div>
+                            </div>
+     
+                            <div
+                                class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm flex flex-col justify-between hover:border-brand-gold transition-colors">
+                                <div>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span
+                                            class="w-8 h-8 rounded-full bg-brand-gold text-white font-bold text-xs flex items-center justify-center">04</span>
+                                        <span class="text-brand-gold">
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+                                                viewbox="0 0 24 24">
+                                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <h4 class="font-bold text-zinc-900 text-base mb-1">Devolva</h4>
+                                    <p class="text-xs text-zinc-600 leading-relaxed">Após o evento, é só entregar as
+                                        peças higienizadas no prazo combinado.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white border-t border-stone-200" data-purpose="kits-catalog" id="kits">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <svg class="w-5 h-5 text-brand-peach" fill="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                                </path>
+                            </svg>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900">Nossos Kits</h2>
+                        </div>
+                        <p class="text-zinc-600 text-sm sm:text-base">Confira alguns dos temas disponíveis. Temos muitas
+                            outras opções sob encomenda!</p>
+                    </div>
+                    <div>
+                        <button
+                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 hover:border-brand-gold text-zinc-800 hover:text-brand-gold font-medium text-sm transition-all shadow-sm"
+                            onclick="openWhatsApp('Olá Josi! Gostaria de conferir a lista completa de todos os temas de kits disponíveis.')">
+                            <span>Ver todos os kits</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mb-10" id="filterContainer">
+                    <button
+                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        onclick="filterKits('all')">Todos</button>
+                    <button
+                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        onclick="filterKits('infantil')">Infantil</button>  
+                    <button
+                        class="filter-btn active px-4 py-2 text-xs font-semibold rounded-full bg-brand-dark text-white transition-all"
+                        onclick="filterKits('adulto')">Adulto</button>
+                    <button
+                        class="filter-btn px-4 py-2 text-xs font-semibold rounded-full bg-stone-100 text-zinc-700 hover:bg-stone-200 transition-all"
+                        onclick="filterKits('menino')">Menino</button>
+                    <button
+                        class="filter-btn px-4 py-2 text-xs font-semibold rounded-full bg-stone-100 text-zinc-700 hover:bg-stone-200 transition-all"
+                        onclick="filterKits('menina')">Menina</button>
+    
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7" id="kitsGrid">
+  
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-brand-charcoal text-white py-20 relative overflow-hidden" data-purpose="why-rent-section"
+            id="vantagens">
+
+            <div
+                class="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none">
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+      
+                    <div class="lg:col-span-4">
+                        <h2 class="font-script text-4xl sm:text-5xl text-brand-gold leading-none">
+                            Por que <br />alugar?
+                        </h2>
+                        <div class="mt-4 flex items-center gap-2">
+                            <svg class="w-6 h-6 text-brand-peach" fill="none" stroke="currentColor" stroke-width="1.8"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                            <div class="w-16 h-0.5 bg-brand-gold/40"></div>
+                        </div>
+                        <p class="text-zinc-400 text-sm mt-4 leading-relaxed">
+                            O sistema pegue e monte é a tendência definitiva para celebrar aniversários e conquistas com
+                            sofisticação, sem custos exorbitantes de decoradores presenciais.
+                        </p>
+                    </div>
+  
+                    <div class="lg:col-span-8 grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+                        <div class="space-y-3">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-brand-gold">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-white text-base">Mais economia</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">Você economiza significativamente e ainda
+                                garante uma festa linda e temática.</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-brand-peach">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewbox="0 0 24 24">
+                                    <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round">
+                                    </path>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-white text-base">Praticidade</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">Zero dor de cabeça. Painéis compactos e
+                                cilindros desmontáveis que cabem no carro.</p>
+                        </div>
+  
+                        <div class="space-y-3">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-brand-gold">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-white text-base">Variedade</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">Temos kits preparados para todas as idades,
+                                estilos infantis e celebrações adultas.</p>
+                        </div>
+  
+                        <div class="space-y-3">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-brand-peach">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                                    viewbox="0 0 24 24">
+                                    <path
+                                        d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-white text-base">Do seu jeito</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">Você monta e decora no seu ritmo, com total
+                                liberdade e carinho artesanal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-14 bg-gradient-to-r from-[#FBF8F3] via-[#F4EDE2] to-[#EFE4D6] border-y border-stone-300/70"
+            data-purpose="whatsapp-conversion-banner">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div
+                    class="rounded-3xl bg-white p-8 sm:p-10 shadow-card border border-stone-200/80 flex flex-col lg:flex-row items-center justify-between gap-8">
+   
+                    <div class="flex items-center gap-6">
+                        <div
+                            class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-brand-whatsapp/15 text-brand-whatsapp flex items-center justify-center flex-shrink-0 animate-float-pulse">
+                            <svg class="w-10 h-10 sm:w-12 sm:h-12 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 tracking-tight">Fale agora pelo
+                                WhatsApp!</h3>
+                            <p class="text-zinc-600 text-sm sm:text-base mt-1">Tire suas dúvidas, consulte a
+                                disponibilidade de data e faça sua reserva sem burocracia.</p>
+                        </div>
+                    </div>
+  
+                    <div class="flex flex-col sm:flex-row items-center gap-4 w-full lg:w-auto">
+                        <div class="text-center lg:text-right hidden sm:block">
+                            <span class="font-script text-2xl text-brand-peach block -rotate-3">Estamos prontos</span>
+                            <span class="text-xs text-zinc-500 font-medium">para te atender com carinho!</span>
+                        </div>
+                        <button
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white px-8 py-4 rounded-full font-bold text-base shadow-glow transition-all duration-200"
+                            onclick="openWhatsApp('Olá Josi Decorações! Gostaria de consultar datas e fazer uma reserva.')">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                                </path>
+                            </svg>
+                            <span>Chamar no WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-brand-nude" data-purpose="faq-section" id="duvidas">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-brand-gold text-xs uppercase tracking-widest font-bold">Tire todas as
+                        dúvidas</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-zinc-900 mt-1">Perguntas Frequentes</h2>
+                    <p class="text-zinc-600 text-sm mt-2">Como funciona o aluguel de pegue e monte na Josi Decorações
+                    </p>
+                </div>
+
+                <div class="space-y-4" id="faqAccordion">
+ 
+                    <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                        <button
+                            class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-zinc-900 focus:outline-none"
+                            onclick="toggleFaq(1)">
+                            <span>O que é o conceito "Pegue e Monte"?</span>
+                            <svg class="w-5 h-5 text-brand-gold transition-transform transform rotate-0" fill="none"
+                                id="faqIcon-1" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed border-t border-stone-100 pt-3"
+                            id="faqContent-1">
+                            É uma modalidade econômica e prática onde nós fornecemos toda a estrutura decorativa pronta
+                            (painel, capas temáticas, trio de cilindros, suportes de doces e pelúcias). O cliente retira
+                            o kit conosco em Golandim, realiza a montagem no local da festa e devolve após o evento.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                        <button
+                            class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-zinc-900 focus:outline-none"
+                            onclick="toggleFaq(2)">
+                            <span>O kit cabe em um carro de passeio convencional?</span>
+                            <svg class="w-5 h-5 text-brand-gold transition-transform transform rotate-0" fill="none"
+                                id="faqIcon-2" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed border-t border-stone-100 pt-3"
+                            id="faqContent-2">
+                            Sim! Nossa estrutura é pensada especialmente para isso. Nossos cilindros encaixam um dentro
+                            do outro e as estruturas de ferro dos painéis são desmontáveis. Qualquer carro de passeio
+                            com bancos traseiros livres transporta com facilidade.
+                        </div>
+                    </div>
+ 
+                    <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                        <button
+                            class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-zinc-900 focus:outline-none"
+                            onclick="toggleFaq(3)">
+                            <span>Como funciona a retirada e a devolução?</span>
+                            <svg class="w-5 h-5 text-brand-gold transition-transform transform rotate-0" fill="none"
+                                id="faqIcon-3" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed border-t border-stone-100 pt-3"
+                            id="faqContent-3">
+                            A retirada é realizada normalmente um dia antes da festa ou na manhã do evento, no bairro
+                            Golandim em São Gonçalo do Amarante. A devolução acontece no dia seguinte, no horário
+                            acordado pelo WhatsApp no ato do contrato.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                        <button
+                            class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-zinc-900 focus:outline-none"
+                            onclick="toggleFaq(4)">
+                            <span>Os balões e doces estão inclusos nos kits?</span>
+                            <svg class="w-5 h-5 text-brand-gold transition-transform transform rotate-0" fill="none"
+                                id="faqIcon-4" stroke="currentColor" viewbox="0 0 24 24">
+                                <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed border-t border-stone-100 pt-3"
+                            id="faqContent-4">
+                            Os kits incluem os suportes de bandejas, vasos decorativos, personagens e mobília
+                            cenográfica. Balões, bolo e doces comestíveis ficam por conta do cliente, dando a liberdade
+                            de escolher seus fornecedores preferidos!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-dark text-white pt-16 pb-12 border-t border-white/10" data-purpose="footer-section"
+        id="contato">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="font-serif italic text-3xl text-white">Josi</span>
+                        <svg class="w-5 h-5 text-brand-peach" fill="currentColor" viewbox="0 0 24 24">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+                            </path>
+                        </svg>
+                        <span
+                            class="text-[10px] tracking-[0.25em] uppercase text-zinc-300 font-semibold">Decorações</span>
+                    </div>
+                    <p class="text-zinc-400 text-sm max-w-sm leading-relaxed">
+                        Especialistas em locação de kits 'Pegue e Monte' para festas e comemorações inesquecíveis. Faça
+                        momentos mágicos caberem no seu bolso.
+                    </p>
+                    <div class="flex items-center gap-2 text-zinc-300 text-sm">
+                        <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+                            <path clip-rule="evenodd"
+                                d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                fill-rule="evenodd"></path>
+                        </svg>
+                        <span>Golandim – São Gonçalo do Amarante / RN</span>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-white text-sm font-semibold tracking-wider uppercase">Navegação</h4>
+                    <ul class="space-y-2 text-sm text-zinc-400">
+                        <li><a class="hover:text-brand-gold transition-colors" href="#top">Início</a></li>
+                        <li><a class="hover:text-brand-gold transition-colors" href="#kits">Catálogo de Temas</a></li>
+                        <li><a class="hover:text-brand-gold transition-colors" href="#como-funciona">Como Funciona</a>
+                        </li>
+                        <li><a class="hover:text-brand-gold transition-colors" href="#vantagens">Por Que Alugar</a></li>
+                        <li><a class="hover:text-brand-gold transition-colors" href="#duvidas">Perguntas Frequentes</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-white text-sm font-semibold tracking-wider uppercase">Atendimento &amp; Social</h4>
+                    <div class="space-y-2 text-sm">
+                        <a class="flex items-center gap-2.5 text-zinc-400 hover:text-brand-peach transition-colors"
+                            href="https://instagram.com" rel="noopener noreferrer" target="_blank">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                                </path>
+                            </svg>
+                            <span>Siga-nos no Instagram</span>
+                        </a>
+                        <button
+                            class="flex items-center gap-2.5 text-zinc-400 hover:text-brand-whatsapp transition-colors text-left"
+                            onclick="openWhatsApp('Olá Josi! Gostaria de tirar uma dúvida sobre os kits de pegue e monte.')">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                                </path>
+                            </svg>
+                            <span>Fale conosco no WhatsApp</span>
+                        </button>
+                    </div>
+                    <div class="pt-2">
+                        <span class="font-script text-2xl text-brand-gold block">Josi Decorações</span>
+                        <span class="font-script text-xl text-brand-nudeSoft -mt-1 block">Pegue e monte sua festa!
+                            ♡</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-zinc-500">
+                <p>© 2026 Josi Decorações. Todos os direitos reservados | Desenvolvido por <a href="https://jrsilvadev-links.vercel.app" target="_blank" class="hover:text-brand-gold transition-colors">@jrsilvadev</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 z-50 flex items-center group" data-purpose="floating-whatsapp">
+        <div
+            class="hidden md:block mr-3 bg-brand-charcoal text-white text-xs px-3 py-1.5 rounded-lg shadow-lg border border-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
+            Fale Conosco no WhatsApp!
+        </div>
+        <button aria-label="Abrir conversa no WhatsApp"
+            class="w-14 h-14 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white rounded-full flex items-center justify-center shadow-glow transform hover:scale-110 transition-all duration-300 animate-bounce"
+            onclick="openWhatsApp('Olá! Encontrei o site da Josi Decorações e gostaria de tirar dúvidas sobre os kits pegue e monte.')">
+            <svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+                <path
+                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                </path>
+            </svg>
+        </button>
+    </div>
+
+    <div class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+        data-purpose="details-modal" id="kitModal">
+        <div class="relative bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl transition-all">
+            <!-- Close Button -->
+            <button
+                class="absolute top-4 right-4 z-10 w-10 h-10 bg-black/50 hover:bg-black text-white rounded-full flex items-center justify-center transition-colors"
+                onclick="closeModal()">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                    <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+
+            <div class="grid md:grid-cols-2">
+   
+                <div class="relative h-64 md:h-full bg-stone-100">
+                    <img alt="Kit de festa" class="w-full h-full object-cover" id="modalImage" src="" />
+                    <span
+                        class="absolute top-4 left-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+                        id="modalBadge"></span>
+                </div>
+
+                <div class="p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-zinc-400 uppercase tracking-widest">Detalhes da
+                            Locação</span>
+                        <h3 class="text-2xl font-bold text-zinc-900 mt-1" id="modalTitle"></h3>
+                        <div class="mt-2 mb-4">
+                            <span class="text-xs text-zinc-500 block">Investimento no aluguel:</span>
+                            <span class="text-2xl font-extrabold text-brand-gold" id="modalPrice"></span>
+                        </div>
+    
+                        <div class="border-t border-stone-200 pt-4">
+                            <h4 class="text-xs font-bold text-zinc-800 uppercase tracking-wider mb-2">Itens inclusos
+                                neste kit:</h4>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-zinc-600" id="modalItems">
+      
+                            </ul>
+                        </div>
+                        <div class="bg-stone-50 rounded-xl p-3 border border-stone-200 mt-4 text-xs text-zinc-500">
+                            Retirada e devolução: Rua Santa Mariana, 110 - Golandim (São Gonçalo do Amarante/RN).
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-stone-200">
+                        <button
+                            class="w-full inline-flex items-center justify-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white py-3.5 px-6 rounded-full font-bold text-sm shadow-glow transition-all"
+                            id="modalWhatsAppBtn">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z">
+                                </path>
+                            </svg>
+                            <span>Consultar Data no WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script data-purpose="app-logic">
+
+        const WHATSAPP_NUMBER = "5584987887719";
+
+        const KITS_DATA = [
+            {
+                id: "safari",
+                title: "Kit Safari",
+                category: ["infantil", "menino"],
+                price: "R$ 160,00",
+                image: "/assets/image/kit_safari.jpg",
+                badge: "Mais Pedido",
+                items: [
+                    "Painel temático circular com capa Safari sublimada",
+                    "Trio de cilindros com capas personalizadas",
+                    "6 Pelúcias de bichinhos do Safari em perfeito estado",
+                    "Kit de 5 suportes e bandejas rústicas e douradas",
+                    "Tapete de grama sintética de alta densidade",
+                    "1 Boleira central decorativa para bolo cenográfico"
+                ]
+            },
+            {
+                id: "gamer",
+                title: "Kit Gamer Personalizado",
+                category: ["infantil","menino"],
+                price: "R$ 190,00",
+                image: "/assets/image/kit_gamer.jpg",
+                badge: "Diferenciado",
+                items: [
+                    "Painel temático circular com capa Safari sublimada",
+                    "Trio de cilindros com capas personalizadas",
+                    "6 Pelúcias de bichinhos do Safari em perfeito estado",
+                    "Kit de 5 suportes e bandejas rústicas e douradas",
+                    "Tapete de grama sintética de alta densidade",
+                    "1 Boleira central decorativa para bolo cenográfico"
+                ]
+            },
+            {
+                id: "princesa",
+                title: "Kit Princesa",
+                category: ["infantil", "menina"],
+                price: "R$ 180,00",
+                image: "/assets/image/kit_princesa.jpg",
+                badge: "Destaque",
+                items: [
+                    "Painel romano ou redondo rosa e dourado clássico",
+                    "Trio de cilindros com estampas das princesas",
+                    "Miniaturas/adornos de castelo e carruagem de luxo",
+                    "6 Bandejas de cerâmica rosé e dourada",
+                    "Boleira nobre com acabamento trabalhado",
+                    "Tapete felpudo/nude especial"
+                ]
+            },
+            {
+                id: "barbie",
+                title: "Kit Barbie",
+                category: ["infantil", "menina"],
+                price: "R$ 180,00",
+                image: "/assets/image/kit_barbie.jpg",
+                badge: "Lindo & Charmoso",
+                items: [
+                    "Painel redondo temático com capa da Barbie",
+                    "Painel romano rosa",
+                    "Trio de cilindros nas cores: rosa e branco",
+                    "Caixote de madeira da cor branca com acabamento rústico",
+                    "Miniaturas/acessórios da Barbie: Salto e bolsa",
+                    "8 Bandejas e jarros nas cores rosa e branco",
+                ]
+            },
+            {
+                id: "adulto1",
+                title: "Kit Adulto 1",
+                category: ["adulto", "menino", "menina"],
+                price: "R$ 150,00",
+                image: "/assets/image/kit_adulto1.jpg",
+                badge: "Minimalista",
+                items: [
+                    "Cilindro para bolões de 1,20m",
+                    "5 Bandejas e vasos coloridos (azul, dourado)",
+                    "Mesa de apoio de madeira cor branca"  
+                ]
+            },
+            {
+                id: "adulto2",
+                title: "Kit Adulto 2",
+                category: ["adulto", "menino", "menina"],
+                price: "R$ 150,00",
+                image: "/assets/image/kit_adulto2.jpg",
+                badge: "Elegante",
+                items: [
+                    "Cilindro para bolões de 1,20m: Happy Birthday",
+                    "4 Bandejas e vasos coloridos (branco e dourado)",
+                    "Mesa de apoio de madeira cor branca",
+                    "Detalhes do fundo do mar"
+                ]
+            },
+            {
+                id: "adulto3",
+                title: "Kit Adulto 3",
+                category: ["adulto", "menina"],
+                price: "R$ 150,00",
+                image: "/assets/image/kit_adulto3.jpg",
+                badge: "Charmoso",
+                items: [
+                    "2 paineis. Laranja e tema havai",
+                    "3 Cilindros de apoio (laranja)",
+                    "3 minimesas de apoio (douradas)",
+                    "4 Bandejas e vasos coloridos (branco e dourado)",
+                    "Mesa de apoio de madeira (branca)",
+                    "12 bandeijas e jarros para doces e salgados (branco, rosa e laranja)"
+                ]
+            },
+            {
+                id: "fazendinha",
+                title: "Kit Fazendinha",
+                category: ["infantil", "menino", "menina"],
+                price: "R$ 170,00",
+                image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBIKtCZxBpc51QVSS3_aG33MQfSPB8F6SKG3p5nXxhPrEPnj4ejV6AIk06yACGzdlfgJIP49DuOVokf40UqyVrbgLOqfg7ZTVcnYTPAgzxH6KBUIUJHNb0qBNhlEu2senX5p6yYuBYZhUoAzARw3taA_IbExmaaiW1h414iYHDJB2VZkJ94iIWmVUsMGkSSmJQ9WZ42M9mSpBV4tuquCzEkcTCE0ZFabCqq8EFX4HUKkUvV3ornUjDuPXlk-LtrhjLDPw",
+                badge: "Encantador",
+                items: [
+                    "Painel temático rústico celebrizando o celeiro e animais",
+                    "Trio de cilindros revestidos em padronagem xadrez/madeira",
+                    "Animais da fazendinha em pelúcia e biscuit premium",
+                    "Suportes em cerâmica e peças em madeira rústica",
+                    "Feno decorativo sintético e tapete verde",
+                    "Boleira central de destaque"
+                ]
+            }
+        ];
+
+
+        function openWhatsApp(message) {
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+     
+        function renderKits(filter = "all") {
+            const grid = document.getElementById("kitsGrid");
+            if (!grid) return;
+
+            grid.innerHTML = "";
+
+            const filtered = filter === "all"
+                ? KITS_DATA
+                : KITS_DATA.filter(k => k.category.includes(filter));
+
+            filtered.forEach(kit => {
+                const card = document.createElement("div");
+                card.className = "bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between group";
+
+                card.innerHTML = `
+          <div>
+            <div class="relative h-52 sm:h-48 overflow-hidden bg-stone-100">
+              <img src="${kit.image}" alt="${kit.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <span class="absolute top-3 left-3 bg-brand-dark/85 text-brand-gold text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+                ${kit.badge}
+              </span>
+            </div>
+            
+            <div class="p-5">
+              <h3 class="text-lg font-bold text-zinc-900 group-hover:text-brand-gold transition-colors">${kit.title}</h3>
+              <p class="text-xs text-zinc-500 mt-1">A partir de</p>
+              <p class="text-xl font-extrabold text-zinc-900">${kit.price}</p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5">
+            <button onclick="openKitModal('${kit.id}')" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-black text-white text-xs font-bold py-3 px-4 rounded-xl transition-all">
+              <span>Ver detalhes</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+          </div>
+        `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterKits(category) {
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.classList.remove("bg-brand-dark", "text-white");
+                btn.classList.add("bg-stone-100", "text-zinc-700");
+            });
+
+            const activeBtn = event.currentTarget;
+            if (activeBtn) {
+                activeBtn.classList.add("bg-brand-dark", "text-white");
+                activeBtn.classList.remove("bg-stone-100", "text-zinc-700");
+            }
+
+            renderKits(category);
+        }
+
+        function openKitModal(kitId) {
+            const kit = KITS_DATA.find(k => k.id === kitId);
+            if (!kit) return;
+
+            document.getElementById("modalTitle").innerText = kit.title;
+            document.getElementById("modalPrice").innerText = kit.price;
+            document.getElementById("modalBadge").innerText = kit.badge;
+            document.getElementById("modalImage").src = kit.image;
+
+            const itemsList = document.getElementById("modalItems");
+            itemsList.innerHTML = "";
+            kit.items.forEach(item => {
+                const li = document.createElement("li");
+                li.className = "flex items-start gap-2";
+                li.innerHTML = `
+          <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <span>${item}</span>
+        `;
+                itemsList.appendChild(li);
+            });
+
+            const btnWhatsApp = document.getElementById("modalWhatsAppBtn");
+            btnWhatsApp.onclick = () => {
+                openWhatsApp(`Olá Josi! Gostaria de consultar a disponibilidade do ${kit.title} (${kit.price}) para uma data específica.`);
+            };
+
+            const modal = document.getElementById("kitModal");
+            modal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+        }
+
+        function closeModal() {
+            const modal = document.getElementById("kitModal");
+            modal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+        }
+
+        function toggleFaq(index) {
+            const content = document.getElementById(`faqContent-${index}`);
+            const icon = document.getElementById(`faqIcon-${index}`);
+
+            if (content.classList.contains("hidden")) {
+                content.classList.remove("hidden");
+                icon.classList.add("rotate-180");
+            } else {
+                content.classList.add("hidden");
+                icon.classList.remove("rotate-180");
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            renderKits("all");
+
+            const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+            const mobileNav = document.getElementById("mobileNav");
+
+            if (mobileMenuBtn && mobileNav) {
+                mobileMenuBtn.addEventListener("click", () => {
+                    mobileNav.classList.toggle("hidden");
+                });
+
+                // Close menu on link click
+                mobileNav.querySelectorAll("a").forEach(link => {
+                    link.addEventListener("click", () => {
+                        mobileNav.classList.add("hidden");
+                    });
+                });
+            }
+
+            // Close modal on Escape press
+            window.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    closeModal();
+                }
+            });
+
+            // Close modal when clicking on overlay background
+            const modal = document.getElementById("kitModal");
+            if (modal) {
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) {
+                        closeModal();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
